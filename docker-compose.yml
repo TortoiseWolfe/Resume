@@ -2,6 +2,8 @@ version: '3.8'
 
 services:
   app:
+    # A ceiling, not yet measured: a container with none can take the whole machine.
+    mem_limit: 4g
     build:
       context: .
       dockerfile: Dockerfile.dev
